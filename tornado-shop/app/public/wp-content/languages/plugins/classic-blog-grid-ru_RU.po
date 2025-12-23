@@ -1,0 +1,333 @@
+# Translation of Plugins - Classic Blog Grid - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - Classic Blog Grid - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-08-17 06:35:03+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - Classic Blog Grid - Stable (latest release)\n"
+
+#: templates/add-new-grid-form.php:785
+msgid "Enter category or tag slugs to exclude, separated by commas. E.g., uncategorized,ads"
+msgstr "Введите ярлыки рубрик или тегов для исключения, разделив их запятыми. Напр.: uncategorized,ads"
+
+#: templates/add-new-grid-form.php:782
+msgid "Exclude Categories or Tags"
+msgstr "Исключить рубрики или теги"
+
+#: templates/add-new-grid-form.php:775
+msgid "Enter category or tag slugs to include, separated by commas. E.g., news,tech"
+msgstr "Введите ярлыки рубрик или тегов, которые нужно включить, разделив их запятыми. Напр.: новости, технологии"
+
+#: templates/add-new-grid-form.php:772
+msgid "Include Categories or Tags"
+msgstr "Включите рубрики или теги"
+
+#: templates/add-new-grid-form.php:759
+msgid "Auto"
+msgstr "Авто"
+
+#: templates/add-new-grid-form.php:754
+msgid "Image Aspect Ratio"
+msgstr "Соотношение сторон изображения"
+
+#: templates/add-new-grid-form.php:746
+msgid "Enable pagination for post navigation."
+msgstr "Включите пагинацию для навигации по записям."
+
+#: templates/add-new-grid-form.php:742
+msgid "Show Pagination"
+msgstr "Показывать разбивку на страницы"
+
+#: templates/add-new-grid-form.php:810
+msgid "Enter your custom CSS rules here. These will be applied globally."
+msgstr "Введите здесь Ваши пользовательские правила CSS. Они будут применяться глобально."
+
+#: templates/add-new-grid-form.php:800
+msgid "Custom CSS"
+msgstr "Пользовательские CSS"
+
+#: templates/add-new-grid-form.php:480
+msgid "Styling and Customization"
+msgstr "Стилизация и настройка"
+
+#: templates/add-new-grid-form.php:235
+msgid "Layout Settings"
+msgstr "Настройки макета"
+
+#: templates/add-new-grid-form.php:225
+msgid "list-category"
+msgstr "список-рубрика"
+
+#: templates/add-new-grid-form.php:220
+msgid "List with Category Sidebar Layout"
+msgstr "Макет списка с боковой панелью рубрики"
+
+#: templates/add-new-grid-form.php:212
+msgid "Grid with Category Sidebar Layout"
+msgstr "Макет сетки с боковой панелью рубрики"
+
+#: templates/add-new-grid-form.php:207
+msgid "Category Sidebar"
+msgstr "Боковая панель рубрики"
+
+#: templates/add-new-grid-form.php:198
+msgid "timeline-list"
+msgstr "временная шкала-список"
+
+#: templates/add-new-grid-form.php:193
+msgid "Timeline Layout"
+msgstr "Макет временной шкалы"
+
+#: templates/add-new-grid-form.php:186
+msgid "alternate-list"
+msgstr "альтернативный-список"
+
+#: templates/add-new-grid-form.php:181
+msgid "Alternate List Layout"
+msgstr "Макет альтернативного списка"
+
+#: templates/add-new-grid-form.php:174
+msgid "layout4"
+msgstr "макет4"
+
+#: templates/add-new-grid-form.php:169
+msgid "Carousel Layout"
+msgstr "Макет карусели"
+
+#: templates/add-new-grid-form.php:162
+msgid "category-tab"
+msgstr "рубрика-вкладка"
+
+#: templates/add-new-grid-form.php:157
+msgid "Grid With Category Tab Layout"
+msgstr "Макет сетки с вкладкой рубрики"
+
+#: templates/add-new-grid-form.php:145 templates/add-new-grid-form.php:150
+msgid "Grid With search Bar Layout"
+msgstr "Макет сетки с панелью поиска"
+
+#: templates/add-new-grid-form.php:138
+msgid "box"
+msgstr "бокс"
+
+#: templates/add-new-grid-form.php:133
+msgid "Grid Box Layout"
+msgstr "Макет бокса сеткой"
+
+#: templates/add-new-grid-form.php:121 templates/add-new-grid-form.php:126
+msgid "Slider Thumbnail Layout"
+msgstr "Макет миниатюр слайдера"
+
+#: includes/clbgd-masonary-load.php:102 includes/clbgd-search-results.php:120
+#: templates/blog-alternate-list.php:149 templates/blog-box.php:150
+#: templates/blog-carousel.php:142 templates/blog-category-sidebar.php:165
+#: templates/blog-category-tab.php:174 templates/blog-list-category.php:174
+#: templates/blog-list.php:147 templates/blog-masonry.php:139
+#: templates/blog-search-layout.php:159 templates/blog-slider-thumbnail.php:145
+#: templates/blog-slider.php:144 templates/blog-timeline-list.php:148
+msgid "Share:"
+msgstr "Поделиться:"
+
+#: includes/class-classic-blog-grid-core.php:198
+#: includes/class-classic-blog-grid-core.php:199
+msgid "License Key"
+msgstr "Лицензионный ключ"
+
+#. Plugin URI of the plugin
+#: classic-blog-grid.php
+msgid "https://www.theclassictemplates.com/products/classic-blog-grid-pro"
+msgstr "https://www.theclassictemplates.com/products/classic-blog-grid-pro"
+
+#: templates/clbgd-dashboard.php:43 templates/clbgd-dashboard.php:44
+#: templates/clbgd-dashboard.php:45 templates/clbgd-dashboard.php:46
+#: templates/clbgd-dashboard.php:55 templates/clbgd-dashboard.php:56
+#: templates/clbgd-dashboard.php:57 templates/clbgd-dashboard.php:58
+#: templates/clbgd-dashboard.php:59 templates/clbgd-dashboard.php:68
+#: templates/clbgd-dashboard.php:69 templates/clbgd-dashboard.php:70
+#: templates/clbgd-templates.php:111 templates/clbgd-templates.php:112
+#: templates/clbgd-templates.php:113 templates/clbgd-templates.php:118
+#: templates/clbgd-templates.php:119 templates/clbgd-templates.php:120
+msgid "check"
+msgstr "отмечать"
+
+#: templates/add-new-grid-form.php:45 templates/clbgd-dashboard.php:7
+#: templates/clbgd-templates.php:5
+msgid "Icon"
+msgstr "Значок"
+
+#: includes/clbgd-search-results.php:148 templates/blog-alternate-list.php:193
+#: templates/blog-box.php:197 templates/blog-category-sidebar.php:193
+#: templates/blog-category-tab.php:209 templates/blog-list-category.php:209
+#: templates/blog-list.php:189 templates/blog-masonry.php:187
+#: templates/blog-search-layout.php:193 templates/blog-timeline-list.php:196
+msgid "Next »"
+msgstr "Следующая »"
+
+#: includes/clbgd-search-results.php:147 templates/blog-alternate-list.php:192
+#: templates/blog-box.php:196 templates/blog-category-sidebar.php:192
+#: templates/blog-category-tab.php:208 templates/blog-list-category.php:208
+#: templates/blog-list.php:188 templates/blog-masonry.php:186
+#: templates/blog-search-layout.php:192 templates/blog-timeline-list.php:195
+msgid "« Previous"
+msgstr "« Предыдущая"
+
+#: templates/blog-alternate-list.php:182 templates/blog-box.php:185
+#: templates/blog-list.php:179 templates/blog-masonry.php:220
+#: templates/blog-search-layout.php:202 templates/blog-timeline-list.php:184
+msgid "No posts found."
+msgstr "Записей не найдено."
+
+#: templates/blog-alternate-list.php:171 templates/blog-box.php:174
+#: templates/blog-list.php:170 templates/blog-timeline-list.php:167
+msgid "Read More"
+msgstr "Читать далее"
+
+#: includes/clbgd-masonary-load.php:123 includes/clbgd-search-results.php:90
+#: templates/blog-alternate-list.php:122 templates/blog-box.php:120
+#: templates/blog-carousel.php:134 templates/blog-category-sidebar.php:138
+#: templates/blog-category-tab.php:145 templates/blog-list-category.php:142
+#: templates/blog-list.php:118 templates/blog-masonry.php:160
+#: templates/blog-search-layout.php:129 templates/blog-slider-thumbnail.php:117
+#: templates/blog-slider.php:113 templates/blog-timeline-list.php:112
+#: templates/blog-timeline-list.php:117
+msgid "Comments"
+msgstr "Комментарии"
+
+#: includes/clbgd-masonary-load.php:72 includes/clbgd-search-results.php:84
+#: templates/blog-alternate-list.php:117 templates/blog-box.php:115
+#: templates/blog-carousel.php:129 templates/blog-category-sidebar.php:134
+#: templates/blog-category-tab.php:139 templates/blog-list-category.php:137
+#: templates/blog-list.php:112 templates/blog-masonry.php:104
+#: templates/blog-search-layout.php:123 templates/blog-slider-thumbnail.php:106
+#: templates/blog-slider.php:102 templates/blog-timeline-list.php:108
+msgid "By"
+msgstr "Автор"
+
+#: includes/clbgd-masonary-load.php:78 includes/clbgd-search-results.php:98
+#: templates/blog-alternate-list.php:128 templates/blog-box.php:128
+#: templates/blog-carousel.php:94 templates/blog-category-sidebar.php:143
+#: templates/blog-category-tab.php:128 templates/blog-list-category.php:148
+#: templates/blog-list.php:101 templates/blog-masonry.php:111
+#: templates/blog-search-layout.php:136 templates/blog-slider-thumbnail.php:111
+#: templates/blog-slider.php:107 templates/blog-timeline-list.php:123
+msgid "Category: "
+msgstr "Рубрика: "
+
+#: templates/add-new-grid-form.php:823
+msgid "Add Grid"
+msgstr "Добавить сетку"
+
+#: templates/add-new-grid-form.php:823
+msgid "Update Grid"
+msgstr "Обновление сетки"
+
+#: templates/add-new-grid-form.php:109 templates/add-new-grid-form.php:113
+msgid "Slider Layout"
+msgstr "Макет слайдера"
+
+#: templates/add-new-grid-form.php:98 templates/add-new-grid-form.php:103
+msgid "Masonry Layout"
+msgstr "Макет кладки"
+
+#: global-functions.php:141 templates/add-new-grid-form.php:88
+#: templates/add-new-grid-form.php:92 templates/clbgd-dashboard.php:78
+#: templates/clbgd-templates.php:99
+msgid "List Layout"
+msgstr "Макет списка"
+
+#: templates/add-new-grid-form.php:79
+msgid "Grid Layout"
+msgstr "Макет сетки"
+
+#: templates/add-new-grid-form.php:70
+msgid "Grid Title"
+msgstr "Название сетки"
+
+#: includes/class-classic-blog-grid-core.php:280
+msgid "Insufficient permissions."
+msgstr "Недостаточно разрешений."
+
+#: includes/class-classic-blog-grid-core.php:276
+msgid "Security check failed."
+msgstr "Проверка безопасности не удалась."
+
+#: includes/class-classic-blog-grid-core.php:186
+#: includes/class-classic-blog-grid-core.php:187
+msgid "Templates"
+msgstr "Шаблоны"
+
+#: includes/class-classic-blog-grid-core.php:169
+#: includes/class-classic-blog-grid-core.php:170
+msgid "All Grids"
+msgstr "Все сетки"
+
+#: includes/class-classic-blog-grid-core.php:145
+msgid "No grids found in Trash"
+msgstr "В корзине не найдено ни одной сетки"
+
+#: includes/class-classic-blog-grid-core.php:144
+msgid "No grids found"
+msgstr "Сетки не найдены"
+
+#: includes/class-classic-blog-grid-core.php:143
+msgid "Search Grids"
+msgstr "Поиск сетки"
+
+#: includes/class-classic-blog-grid-core.php:142
+msgid "View Grid"
+msgstr "Посмотреть сетку"
+
+#: includes/class-classic-blog-grid-core.php:141
+msgid "New Grid"
+msgstr "Новая сетка"
+
+#: includes/class-classic-blog-grid-core.php:140
+#: templates/add-new-grid-form.php:60
+msgid "Edit Grid"
+msgstr "Изменить сетку"
+
+#: includes/class-classic-blog-grid-core.php:138
+#: includes/class-classic-blog-grid-core.php:139
+#: includes/class-classic-blog-grid-core.php:177
+#: includes/class-classic-blog-grid-core.php:178
+#: templates/add-new-grid-form.php:60
+msgid "Add New Grid"
+msgstr "Добавить новую сетку"
+
+#: includes/class-classic-blog-grid-core.php:137
+msgid "Grid"
+msgstr "Сетка"
+
+#: includes/class-classic-blog-grid-core.php:136
+msgid "Grids"
+msgstr "Сетки"
+
+#: includes/class-classic-blog-grid-core.php:110
+msgid "Shortcode"
+msgstr "Шорткод"
+
+#. Author of the plugin
+#: classic-blog-grid.php
+msgid "classictemplate"
+msgstr "classictemplate"
+
+#. Description of the plugin
+#: classic-blog-grid.php
+msgid "A plugin to display blog posts in various grid formats: list, masonry, and slider."
+msgstr "Плагин для отображения записей в блоге в различных форматах сетки: список, кладка и слайдер."
+
+#. Author URI of the plugin
+#: classic-blog-grid.php
+msgid "https://www.theclassictemplates.com"
+msgstr "https://www.theclassictemplates.com"
+
+#. Plugin Name of the plugin
+#: classic-blog-grid.php includes/class-classic-blog-grid-core.php:158
+#: includes/class-classic-blog-grid-core.php:159
+msgid "Classic Blog Grid"
+msgstr "Classic Blog Grid"

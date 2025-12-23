@@ -1,0 +1,158 @@
+# Translation of Themes - Juice Center in Russian
+# This file is distributed under the same license as the Themes - Juice Center package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-08-18 14:22:16+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: ru\n"
+"Project-Id-Version: Themes - Juice Center\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Juice Center is the perfect WordPress theme for a vibrant and thriving juice bar or smoothie shop. It's a special website template designed to make your juice business stand out in the digital world. Just like a fresh juice bursting with flavors, this theme is packed with features and designs that will make your website appealing and engaging. It's designed to showcase your delicious offerings, from energizing green smoothies to refreshing fruit juices. The theme's layout is like the smooth flow of your business, ensuring that your website looks great on all devices, whether it's a big computer screen or a smartphone. Moreover, this theme is user-friendly. Meaning, you don't need to be a tech expert to use it. You can easily add your juice menu, show off mouth watering images of your drinks, and even share health tips or recipes with your customers. It's like having your own personal blender in the digital world, mixing up all the right ingredients to create an online presence that your customers will love. As a juice bar owner, this theme is your secret ingredient for success. It's like a recipe for a tasty and profitable website. You can attract more customers, take online orders, and even share your passion for healthy living. It's an all-in-one tool to help your juice business thrive in the competitive world of beverages."
+msgstr "Juice Center - идеальная тема WordPress для яркой и процветающей панели соков или магазина смузи. Это специальный шаблон сайта, созданный для того, чтобы Ваша компания по продаже соков выделялась в цифровом мире. Подобно свежему соку, бурлящему ароматами, эта тема наполнена функциями и дизайном, которые сделают Ваш сайт привлекательным и вызывающим взаимодействие. Она создана для демонстрации Ваших вкусных предложений, от заряжающих энергией зеленых смузи до освежающих фруктовых соков. Макет темы подобен плавному течению Вашей компании, гарантируя, что Ваш сайт будет отлично смотреться на всех устройствах, будь то большой экран компьютера или смартфона. Кроме того, эта тема читабельна для пользователя. Это значит, что Вам не нужно быть техническим экспертом, чтобы использовать ее. Вы можете легко добавить меню соков, показать аппетитные изображения Ваших напитков и даже поделиться с клиентами советами или рецептами. Это как Ваш личный блендер в цифровом мире, смешивающий все нужные ингредиенты для создания онлайн-представительства, которое понравится Вашим клиентам. Как владелец соковой панели, эта тема - Ваш секретный ингредиент успеха. Это как рецепт вкусного и прибыльного сайта. Вы сможете привлекать больше клиентов, принимать онлайн-заказы и даже делиться своей страстью к здоровому образу жизни. Это универсальный инструмент, который поможет Вашей компании процветать в конкурентном мире напитков."
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Juice Center"
+msgstr "Juice Center"
+
+#: inc/demo-content.php:148
+msgid "About Us"
+msgstr "О нас"
+
+#: inc/demo-content.php:125
+msgid "Pages"
+msgstr "Страницы"
+
+#: inc/demo-content.php:102
+msgid "Home"
+msgstr "Главная"
+
+#: functions.php:352
+msgid "Juice Center logo"
+msgstr "Логотип Juice Center"
+
+#: functions.php:318
+msgid "Theme Color"
+msgstr "Цвет темы"
+
+#: functions.php:309
+msgid "Manage Global Color Section"
+msgstr "Управление разделом глобального цвета"
+
+#: functions.php:169
+msgid "https://www.theclassictemplates.com/collections/best-wordpress-templates"
+msgstr "https://www.theclassictemplates.com/collections/best-wordpress-templates"
+
+#: functions.php:184
+msgid "https://live.theclassictemplates.com/demo/docs/juice-center-free/"
+msgstr "https://live.theclassictemplates.com/demo/docs/juice-center-free/"
+
+#: functions.php:211
+msgid "Check To Enable This Section"
+msgstr "Отметьте, чтобы включить этот раздел"
+
+#: functions.php:178
+msgid "https://live.theclassictemplates.com/juice-center-pro/"
+msgstr "https://live.theclassictemplates.com/juice-center-pro/"
+
+#: functions.php:175
+msgid "https://wordpress.org/support/theme/juice-center/reviews/#new-post"
+msgstr "https://wordpress.org/support/theme/juice-center/reviews/#new-post"
+
+#: functions.php:172
+msgid "https://wordpress.org/support/theme/juice-center/"
+msgstr "https://wordpress.org/support/theme/juice-center/"
+
+#: template-home-page.php:110
+msgid "Wishlist"
+msgstr "Список желаний"
+
+#: functions.php:270
+msgid "Select category to display products "
+msgstr "Выбрать категорию для отображения товара "
+
+#: functions.php:235
+msgid "Add Section Text"
+msgstr "Добавить текст раздела"
+
+#: functions.php:223
+msgid "Add Section Title"
+msgstr "Добавить название раздела"
+
+#: functions.php:198
+msgid "<p class=\"sec-title\">Manage Products Category Section</p>"
+msgstr "<p class=\"sec-title\">Управление разделом категорий товара</p>"
+
+#: functions.php:197
+msgid "Manage Products Category Section"
+msgstr "Управление разделом категорий товара"
+
+#: functions.php:181
+msgid "https://www.theclassictemplates.com/products/juice-center-wordpress-theme"
+msgstr "https://www.theclassictemplates.com/products/juice-center-wordpress-theme"
+
+#: functions.php:166
+msgid "About Juice Center"
+msgstr "О Juice Center"
+
+#: functions.php:72
+msgid "Add widgets here to appear in your sidebar on blog posts and archive pages."
+msgstr "Добавьте сюда виджеты для их помещения в боковую панель в записях блога и страницах архива."
+
+#: functions.php:70
+msgid "Sidebar 3"
+msgstr "Боковая панель 3"
+
+#: functions.php:62
+msgid "Add widgets here to appear in your sidebar on pages."
+msgstr "Добавить здесь виджеты, которые будут появляться в боковой панели страниц."
+
+#: functions.php:60
+msgid "Page Sidebar"
+msgstr "Боковая панель страницы"
+
+#: functions.php:51
+msgid "Appears on blog page sidebar"
+msgstr "Появляется на боковой панели страницы блога"
+
+#: functions.php:50
+msgid "Blog Sidebar"
+msgstr "Боковая панель блога"
+
+#: footer.php:56
+msgid "TOP"
+msgstr "ВЕРХ"
+
+#: footer.php:44
+msgid "Juice Center WordPress Theme"
+msgstr "Тема Juice Center WordPress"
+
+#: comments.php:67
+msgid "Comments are closed."
+msgstr "Обсуждение закрыто."
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://www.theclassictemplates.com/"
+msgstr "https://www.theclassictemplates.com/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "classictemplate"
+msgstr "classictemplate"
+
+#. Theme URI of the theme
+#: style.css functions.php:163
+#, gp-priority: low
+msgid "https://www.theclassictemplates.com/products/free-juice-wordpress-theme"
+msgstr "https://www.theclassictemplates.com/products/free-juice-wordpress-theme"

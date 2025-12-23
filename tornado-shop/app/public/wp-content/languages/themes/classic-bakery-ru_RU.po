@@ -1,0 +1,1374 @@
+# Translation of Themes - Classic Bakery in Russian
+# This file is distributed under the same license as the Themes - Classic Bakery package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-10-20 14:32:33+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: ru\n"
+"Project-Id-Version: Themes - Classic Bakery\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Classic Bakery theme is appropriate for bakeries, juice, food court, cafe and coffee house, cake and pastry shops, eatery, chocolate and cookie shop, ice-cream corner, beverages, restaurants, hospitality industry and other relevant businesses. The theme has a modern, luxurious and sophisticated design for your visitors to get glued on your website. It has a responsive layout which makes it look perfect on any device screen. It is SEO-friendly which will help your e-commerce site rank soon on major search engines like Google. The theme is user-friendly too with lots of customization and personalization options available. It offers the option to add shortcodes. Also, it is translation-ready and supports RTL layout. It is implemented on bootstrap framework which makes it very handy to use. The theme is optimized for speed therefore it has faster page load times. Indeed it is secure and cleanly coded. The social media option let’s you integrate all your social media pages to add credibility to your work. The testimonial section let’s your visitors and customers comment delicately on your items."
+msgstr "Тема Classic Bakery /Классическая пекарня/ подходит для пекарен, соков, фуд-кортов, кафе и кофеен, магазинов тортов и кондитерских, закусочных, магазинов шоколада и печенья, кафе-мороженого, напитков, ресторанов, гостиничного бизнеса и других соответствующих компаний. Тема имеет современный, роскошный и изысканный дизайн, благодаря которому Ваши посетители будут прикованы к Вашему сайту. У нее адаптивный макет, благодаря которому она идеально смотрится на экране любого устройства. Она читабельна с точки зрения SEO, что поможет Вашему сайту электронной коммерции быстро занять место в основных поисковых системах, таких как Google. Тема также читабельна и имеет множество параметров настройки и персонализации. Она предлагает возможность добавления шорткодов. Кроме того, она готова к переводу и поддерживает макет RTL. Она реализована на фреймворке bootstrap, что делает ее очень удобной в использовании. Тема оптимизирована для скорости, поэтому она быстрее загружает страницы. Кроме того, она безопасна и чисто закодирована. Опция соцсети позволит Вам интегрировать все Ваши страницы в социальных сетях, чтобы добавить доверия к Вашей работе. Раздел с отзывами позволит Вашим посетителям и клиентам деликатно комментировать Ваши товары."
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Classic Bakery"
+msgstr "Classic Bakery"
+
+#: inc/demo-content.php:13 inc/demo-content.php:349
+msgid "You can now visit your site or customize it further."
+msgstr "Теперь Вы можете посетить свой сайт или настроить его еще больше."
+
+#: inc/customizer.php:1144
+msgid "Manage Page Section"
+msgstr "Управление разделом страницы"
+
+#: inc/addon.php:122
+msgid "Bundle of 100+ Themes at $99"
+msgstr "Пакет из 100+ тем по цене $99"
+
+#: inc/addon.php:104
+msgid "Get Bundle at 20% OFF"
+msgstr "Получите пакет со скидкой 20%"
+
+#: inc/addon.php:102
+msgid "Get access to a collection of 100+ stunning WordPress themes for just $99 — featuring designs for every business niche!"
+msgstr "Получите доступ к коллекции из 100+ потрясающих тем WordPress всего за $99 - с дизайнами для любой бизнес-ниши!"
+
+#: inc/addon.php:101
+msgid "WordPress Theme Bundle"
+msgstr "Пакет тем для WordPress"
+
+#: inc/addon.php:82 inc/addon.php:120
+msgid "Get Premium"
+msgstr "Получить Premium"
+
+#: inc/addon.php:60
+msgid "Free Theme Documentation"
+msgstr "Документация по бесплатной теме"
+
+#. translators: 1: Theme name.
+#: inc/addon.php:17 inc/addon.php:31
+msgid "Welcome to %1$s"
+msgstr "Добро пожаловать в %1$s"
+
+#: functions.php:227
+msgid "https://www.theclassictemplates.com/products/wordpress-theme-bundle"
+msgstr "https://www.theclassictemplates.com/products/wordpress-theme-bundle"
+
+#: inc/customizer.php:1256
+msgid "Bottom"
+msgstr "Снизу"
+
+#: inc/customizer.php:1253
+msgid "Top"
+msgstr "Сверху"
+
+#: inc/customizer.php:1249
+msgid "Footer Image Position"
+msgstr "Позиция изображения подвала"
+
+#: inc/customizer.php:38
+msgid "Enable Logo"
+msgstr "Включить логотип"
+
+#: inc/customizer.php:1370
+msgid "Circle"
+msgstr "Круглые"
+
+#: inc/customizer.php:1369
+msgid "Curved"
+msgstr "Кривая"
+
+#: inc/customizer.php:1368
+msgid "Box"
+msgstr "Блок"
+
+#: inc/customizer.php:1363
+msgid "Scroll to Top Button Shape"
+msgstr "Форма кнопки Прокрутить вверх"
+
+#: inc/customizer.php:1353
+msgid "Scroll To Top Button Text"
+msgstr "Текст кнопки Прокрутить вверх"
+
+#: inc/customizer.php:1198
+msgid "404 Text"
+msgstr "Текст 404"
+
+#: inc/customizer.php:1187
+msgid "404 Heading"
+msgstr "Заголовок 404"
+
+#: inc/customizer.php:1177
+msgid "Manage 404 Page Section"
+msgstr "Управление разделом страницы 404"
+
+#: functions.php:351 inc/addon.php:121
+msgid "View Demo"
+msgstr "Смотреть демонстрацию"
+
+#: functions.php:350
+msgid "Free Doc"
+msgstr "Бесплатная документация"
+
+#: functions.php:349
+msgid "Get started"
+msgstr "Приступить"
+
+#: functions.php:346
+msgid "Get Started With Theme By Clicking On Getting Started."
+msgstr "Начните работу с темой, нажав на кнопку Приступить."
+
+#: inc/customizer.php:1102
+msgid "Enable / Disable Time"
+msgstr "Время: вкл/откл"
+
+#: inc/customizer.php:1092
+msgid "Enable / Disable Comments"
+msgstr "Комментарии: вкл/откл"
+
+#: inc/customizer.php:1082
+msgid "Enable / Disable Author"
+msgstr "Автор: вкл/откл"
+
+#: inc/customizer.php:1072
+msgid "Enable / Disable Date "
+msgstr "Дата: вкл/откл "
+
+#: inc/customizer.php:974 inc/customizer.php:1113
+msgid "Ex: \"/\", \"|\", \"-\", ..."
+msgstr "Напр.: \"/\", \"|\", \"-\", ..."
+
+#: inc/customizer.php:973 inc/customizer.php:1112
+msgid "Metabox Seperator"
+msgstr "Разделитель метабокса"
+
+#: inc/customizer.php:290 inc/customizer.php:994 inc/customizer.php:1128
+#: inc/customizer.php:1161
+msgid "No Sidebar"
+msgstr "Без области виджетов"
+
+#: inc/tgm/tgm.php:15
+msgid "Classic Blog Grid"
+msgstr "Classic Blog Grid"
+
+#: woocommerce/checkout/form-checkout.php:32
+msgid "Checkout"
+msgstr "Оформление заказа"
+
+#: inc/customizer.php:1123
+msgid "Single post sidebar layout"
+msgstr "Макет боковой панели отдельной записи"
+
+#: inc/customizer.php:1062
+msgid "Check To Enable Breadcrumb"
+msgstr "Отметьте, чтобы включить навигационную цепочку"
+
+#: inc/customizer.php:1051
+msgid "Manage Single Post Section"
+msgstr "Управление разделом отдельной записи"
+
+#: inc/customizer.php:963
+msgid "Check to Enable Time"
+msgstr "Отметьте, чтобы включить время"
+
+#: inc/customizer.php:952
+msgid "Check to Enable Author"
+msgstr "Отметьте, чтобы включить автора"
+
+#: inc/customizer.php:941
+msgid "Check to Enable Comments"
+msgstr "Отметьте, чтобы включить комментарии"
+
+#: inc/customizer.php:930
+msgid "Check to Enable Date"
+msgstr "Отметьте, чтобы включить дату"
+
+#: sidebar.php:17
+msgid "sidebar2"
+msgstr "боковая панель 2"
+
+#: sidebar.php:11
+msgid "sidebar1"
+msgstr "боковая панель 1"
+
+#: inc/customizer.php:285 inc/customizer.php:1156
+msgid "Theme Page Sidebar Position"
+msgstr "Позиция боковой панели страницы темы"
+
+#: inc/customizer.php:245
+msgid "Product Sale Position"
+msgstr "Позиция распродажи товара"
+
+#: inc/customizer.php:184
+msgid "Check To Enable Related product"
+msgstr "Отметьте, чтобы включить сопутствующий товар"
+
+#: inc/customizer.php:148
+msgid "No"
+msgstr "Нет"
+
+#: inc/customizer.php:147
+msgid "Yes"
+msgstr "Да"
+
+#: inc/customizer.php:145
+msgid "Shop Page Products Navigation"
+msgstr "Навигация по товарам на странице магазина"
+
+#: inc/demo-content.php:148
+msgid "About Us"
+msgstr "О нас"
+
+#: inc/demo-content.php:125
+msgid "Pages"
+msgstr "Страницы"
+
+#: inc/demo-content.php:102
+msgid "Home"
+msgstr "Главная"
+
+#: inc/addon.php:18
+msgid "Theme Demo Import"
+msgstr "Импорт демо темы"
+
+#: inc/customizer.php:316
+msgid "Theme Color"
+msgstr "Цвет темы"
+
+#: inc/customizer.php:306
+msgid "Manage Global Color Section"
+msgstr "Управление разделом глобального цвета"
+
+#: inc/addon.php:61
+msgid "Need more details? Please check our full documentation for detailed theme setup."
+msgstr "Нужны дополнительные подробности? Ознакомьтесь с нашей полной документацией для детальной настройки темы."
+
+#: inc/addon.php:88
+msgid "Are you enjoying our theme? We would love to hear your feedback."
+msgstr "Вам нравится наша тема? Мы будем рады услышать Ваши отзывы."
+
+#: inc/addon.php:87
+msgid "Leave us a review"
+msgstr "Оставьте нам отзыв"
+
+#: inc/addon.php:69
+msgid "Go to our support forum to help you out in case of queries and doubts regarding our theme."
+msgstr "Посетите наш форум поддержки, чтобы помочь Вам в случае возникновения вопросов и сомнений относительно нашей темы."
+
+#: inc/addon.php:68
+msgid "Need Help?"
+msgstr "Нужна помощь?"
+
+#: inc/addon.php:80
+msgid "Are you excited for our theme? Then we will proceed for pro version of theme."
+msgstr "Вам нравится наша тема? Тогда мы перейдем к версии Pro."
+
+#: inc/addon.php:79
+msgid "Pro version of our theme"
+msgstr "Версия Pro нашей темы"
+
+#: functions.php:209
+msgid "https://www.theclassictemplates.com/collections/best-wordpress-templates"
+msgstr "https://www.theclassictemplates.com/collections/best-wordpress-templates"
+
+#: inc/customizer.php:229
+msgid "Woo Products Per Page"
+msgstr "Товаров WooCommerce на странице"
+
+#: inc/customizer.php:211
+msgid "Woo Products Per Row"
+msgstr "Товаров WooCommerce на строку"
+
+#: inc/customizer.php:170
+msgid "Single product Page Sidebar"
+msgstr "Боковая панель отдельной страницы товара"
+
+#: inc/customizer.php:159
+msgid "Check To Enable Single Product Page Sidebar"
+msgstr "Отметьте, чтобы включить боковую панель отдельной страницы товара"
+
+#: inc/customizer.php:120
+msgid " Check To Enable Shop page sidebar"
+msgstr " Отметьте, чтобы включить боковую панель страницы магазина"
+
+#: functions.php:134
+msgid "Sidebar for single product pages"
+msgstr "Боковая панель для отдельных страниц с товарами"
+
+#: functions.php:133
+msgid "Single Product Sidebar"
+msgstr "Боковая панель отдельного товара"
+
+#: inc/customizer.php:1229
+msgid "Footer Background Color"
+msgstr "Цвет фона подвала"
+
+#: inc/customizer.php:1029
+msgid "Blog Page Image Box Shadow"
+msgstr "Тень блока изображения страницы блога"
+
+#: inc/customizer.php:194
+msgid "Woo Product Img Border Radius"
+msgstr "Радиус рамки изображения товара WooCommerce"
+
+#: inc/customizer.php:1252 inc/customizer.php:1344
+msgid "Center"
+msgstr "По центру"
+
+#: inc/customizer.php:1340
+msgid "Scroll To Top Positions"
+msgstr "Позиция Прокрутить вверх"
+
+#: inc/customizer.php:1238
+msgid "Footer Background Image"
+msgstr "Фоновое изображение подвала"
+
+#: inc/customizer.php:1019
+msgid "Show / Hide Blog Post Thumbnail"
+msgstr "Миниатюра записи блога: скрыть/показать"
+
+#: inc/customizer.php:709
+msgid "500px"
+msgstr "500px"
+
+#: inc/customizer.php:707
+msgid "Add the slider image height here (eg. 600px)"
+msgstr "Добавьте сюда высоту изображения слайдера (напр.: 600px)"
+
+#: inc/customizer.php:706
+msgid "Slider Image Height"
+msgstr "Высота изображения слайдера"
+
+#: functions.php:224
+msgid "https://live.theclassictemplates.com/demo/docs/classic-bakery-free/"
+msgstr "https://live.theclassictemplates.com/demo/docs/classic-bakery-free/"
+
+#: inc/customizer.php:263
+msgid "<p class=\"sec-title\">Manage Site Layout Section</p>"
+msgstr "<p class=\"sec-title\">Управление разделом макета сайта</p>"
+
+#: inc/customizer.php:262
+msgid "Manage Site Layout Section "
+msgstr "Управление разделом макета сайта "
+
+#: inc/customizer.php:695
+msgid "Add Button Link"
+msgstr "Добавить ссылку кнопки"
+
+#: sidebar.php:18
+msgid "Meta"
+msgstr "Мета"
+
+#: sidebar.php:12
+msgid "Archives"
+msgstr "Архивы"
+
+#: inc/customizer.php:135 inc/customizer.php:174
+msgid "Right Sidebar"
+msgstr "Правая боковая панель"
+
+#: inc/customizer.php:134 inc/customizer.php:173
+msgid "Left Sidebar"
+msgstr "Левая боковая панель"
+
+#: inc/customizer.php:109
+msgid "WooCommerce Page Settings"
+msgstr "Настройки страницы WooCommerce"
+
+#: functions.php:125
+msgid "Appears on shop page"
+msgstr "Появиться на странице магазина"
+
+#: functions.php:124 inc/customizer.php:131
+msgid "Shop Page Sidebar"
+msgstr "Боковая панель страницы магазина"
+
+#: inc/customizer.php:1009
+msgid "Full Content"
+msgstr "Всё содержимое"
+
+#: inc/customizer.php:1008
+msgid "Excerpt Content"
+msgstr "Содержимое отрывка"
+
+#: inc/customizer.php:1007
+msgid "No Content"
+msgstr "Без содержимого"
+
+#: inc/customizer.php:1004
+msgid "Post Description Length"
+msgstr "Длина описания записи"
+
+#: inc/customizer.php:993
+msgid "Grid Layout"
+msgstr "Макет сетки"
+
+#: inc/customizer.php:992
+msgid "Four Columns"
+msgstr "Четыре столбца"
+
+#: inc/customizer.php:991
+msgid "Three Columns"
+msgstr "Три столбца"
+
+#: inc/customizer.php:249 inc/customizer.php:289 inc/customizer.php:990
+#: inc/customizer.php:1127 inc/customizer.php:1160 inc/customizer.php:1255
+#: inc/customizer.php:1342
+msgid "Right"
+msgstr "Справа"
+
+#: inc/customizer.php:248 inc/customizer.php:288 inc/customizer.php:989
+#: inc/customizer.php:1126 inc/customizer.php:1159 inc/customizer.php:1254
+#: inc/customizer.php:1343
+msgid "Left"
+msgstr "Слева"
+
+#: inc/customizer.php:986
+msgid "This option work for blog page, blog single page, archive page and search page."
+msgstr "Эта опция работает для страницы блога, отдельной страницы блога, страницы архива и страницы поиска."
+
+#: inc/customizer.php:985
+msgid "Theme Post Sidebar Position"
+msgstr "Позиция боковой панели записи темы"
+
+#: inc/customizer.php:918
+msgid "Manage Post Section"
+msgstr "Управление разделом записи"
+
+#: inc/customizer.php:49
+msgid "Logo Width"
+msgstr "Ширина логотипа"
+
+#: functions.php:116
+msgid "Add widgets here to appear in your sidebar on blog posts and archive pages."
+msgstr "Добавьте сюда виджеты для их помещения в боковую панель в записях блога и страницах архива."
+
+#: functions.php:114
+msgid "Sidebar 3"
+msgstr "Боковая панель 3"
+
+#: functions.php:106
+msgid "Add widgets here to appear in your sidebar on pages."
+msgstr "Добавить здесь виджеты, которые будут появляться в боковой панели страниц."
+
+#: functions.php:104
+msgid "Page Sidebar"
+msgstr "Боковая панель страницы"
+
+#: inc/addon.php:63
+msgid "Documentation"
+msgstr "Документация"
+
+#: inc/customizer.php:1327
+msgid "Check To Show Scroll To Top"
+msgstr "Отметьте, чтобы показать прокрутку вверх"
+
+#: footer.php:45 inc/customizer.php:1349
+msgid "TOP"
+msgstr "ВЕРХ"
+
+#: inc/upgrade-to-pro.php:27
+msgid "Rate Us"
+msgstr "Оцените нас"
+
+#: inc/upgrade-to-pro.php:29
+msgid "Support Forum"
+msgstr "Поддержка"
+
+#: inc/upgrade-to-pro.php:33
+msgid "Theme Documentation"
+msgstr "Документация к теме"
+
+#: functions.php:348 inc/upgrade-to-pro.php:23
+msgid "Upgrade Pro"
+msgstr "Обновить до Pro"
+
+#: functions.php:206
+msgid "About Classic Bakery"
+msgstr "О Classic Bakery"
+
+#: inc/customizer.php:1219
+msgid "<p class=\"sec-title\">Manage Footer Section</p>"
+msgstr "<p class=\"sec-title\">Управление разделом подвала</p>"
+
+#: inc/customizer.php:850
+msgid "<p class=\"sec-title\">Manage Category Section</p>"
+msgstr "<p class=\"sec-title\">Управление разделом рубрики</p>"
+
+#: inc/customizer.php:651
+msgid "<p class=\"sec-title\">Manage Slider Section</p> Select Category from the Dropdowns for slider, Also use the given image dimension (1200 x 450)."
+msgstr "<p class=\"sec-title\">Управление разделом слайдера</p> выбрать страницу из выпадающего списка для баннера, также используйте заданный размер изображения (1200 x 450)."
+
+#: inc/customizer.php:650
+msgid "Manage Slider Section"
+msgstr "Управление разделом слайдера"
+
+#: inc/customizer.php:597
+msgid "<p class=\"sec-title\">Manage Social media Section</p>"
+msgstr "<p class=\"sec-title\">Управление разделом соцсети</p>"
+
+#: inc/customizer.php:596
+msgid "Manage Social media Section"
+msgstr "Управление разделом соцсети"
+
+#: inc/customizer.php:334
+msgid "<p class=\"sec-title\">Manage Header Section</p>"
+msgstr "<p class=\"sec-title\">Управление разделом заголовка</p>"
+
+#: inc/customizer.php:815
+msgid "Opacity"
+msgstr "Непрозрачность"
+
+#: inc/customizer.php:554
+msgid " SubMenus Border Color"
+msgstr " Цвет рамки подменю"
+
+#: woocommerce/myaccount/form-login.php:99
+msgid "A link to set a new password will be sent to your email address."
+msgstr "Ссылка для установки нового пароля будет отправлена ​​на ваш email-адрес."
+
+#: inc/customizer.php:1279
+msgid " Copyright Text Color"
+msgstr " Цвет текста авторского права"
+
+#: inc/customizer.php:902
+msgid " Box Outline  Color"
+msgstr " Цвет контура бокса"
+
+#: inc/customizer.php:889
+msgid " Box Color"
+msgstr " Цвет бокса"
+
+#: inc/customizer.php:876
+msgid " Title  Color"
+msgstr " Цвет названия"
+
+#: inc/customizer.php:849
+msgid "Manage Category Section"
+msgstr "Управление разделом рубрики"
+
+#: inc/customizer.php:833
+msgid " Opacity Color"
+msgstr " Цвет непрозрачности"
+
+#: inc/customizer.php:802
+msgid " Arrow Hover Color"
+msgstr " Цвет стрелки при наведении"
+
+#: inc/customizer.php:789
+msgid " Arrow Color"
+msgstr " Цвет стрелки"
+
+#: inc/customizer.php:776
+msgid " Description Color"
+msgstr " Цвет описания"
+
+#: inc/customizer.php:763
+msgid " Title Color"
+msgstr " Цвет названия"
+
+#: inc/customizer.php:580
+msgid " Scroll Border Color"
+msgstr " Цвет рамки прокрутки"
+
+#: inc/customizer.php:567
+msgid " Search Border Color"
+msgstr " Цвет рамки панели поиска"
+
+#: inc/customizer.php:541
+msgid " SubMenus BG Color"
+msgstr " Цвет фона подменю"
+
+#: inc/customizer.php:528
+msgid " SubMenus Hover Color"
+msgstr " Цвет подменю при наведении"
+
+#: inc/customizer.php:515
+msgid " SubMenus Color"
+msgstr " Цвет подменю"
+
+#: inc/customizer.php:502
+msgid " Menus Hover Color"
+msgstr " Цвет меню при наведении"
+
+#: inc/customizer.php:489
+msgid " Menus Color"
+msgstr " Цвет меню"
+
+#: inc/customizer.php:463 inc/customizer.php:476
+msgid " Icon Hover BG Color"
+msgstr " Цвет фона значка при наведении"
+
+#: inc/customizer.php:450 inc/customizer.php:1318
+msgid " Icon Hover Color"
+msgstr " Цвет значка при наведении"
+
+#: inc/customizer.php:437 inc/customizer.php:1305
+msgid " Icon Border Color"
+msgstr " Цвет рамки значка"
+
+#: inc/customizer.php:424 inc/customizer.php:1292
+msgid " Icon Color"
+msgstr " Цвет значка"
+
+#: inc/customizer.php:411 inc/customizer.php:750
+msgid " Button Hover Color"
+msgstr " Цвет кнопки при наведении"
+
+#: inc/customizer.php:398 inc/customizer.php:737
+msgid " Button Text Color"
+msgstr " Цвет текста кнопки"
+
+#: inc/customizer.php:385
+msgid " Button Border Color"
+msgstr " Цвет рамки кнопки"
+
+#: inc/customizer.php:372 inc/customizer.php:724
+msgid " Button Color"
+msgstr " Цвет кнопки"
+
+#: inc/customizer.php:103
+msgid "Site Tagline Color"
+msgstr "Цвет краткого описания сайта"
+
+#: inc/customizer.php:79
+msgid "Site Title Color"
+msgstr "Цвет названия сайта"
+
+#: inc/addon.php:140
+msgctxt "If you like this theme, rate it"
+msgid "rate it"
+msgstr "оцените ее"
+
+#: inc/addon.php:140
+msgid "Rate it"
+msgstr "Оцените ее"
+
+#. translators: 1: Theme name, 2: Author name, 3: Call to action text.
+#: inc/addon.php:137
+msgid "%1$s is proudly brought to you by %2$s. If you like this theme, %3$s :)"
+msgstr "%1$sпредставлен вам от лица %2$s. Если вам понравилась тема, %3$s :)"
+
+#. translators: %s: Theme name.
+#: inc/addon.php:114
+msgid "Getting started with %s"
+msgstr "Начать с %s"
+
+#: inc/upgrade-to-pro.php:25
+msgid "Premium Demo"
+msgstr "Демо-версия Premium"
+
+#: inc/addon.php:90
+msgid "Rate This Theme"
+msgstr "Оцените эту тему"
+
+#: inc/addon.php:71
+msgid "Contact Us"
+msgstr "Напишите нам"
+
+#: inc/upgrade-to-pro.php:31
+msgid "Theme Page"
+msgstr "Страница темы"
+
+#: inc/addon.php:34
+msgid "Do you want to configure this theme? Look no further, our easy-to-follow theme documentation will walk you through it."
+msgstr "Вы хотите настроить эту тему? Не ищите дальше, наша простая и понятная документация по теме проведет Вас через все это."
+
+#. translators: 1: Theme name, 2: Theme version.
+#: functions.php:344
+msgid "Welcome to %1$s %2$s"
+msgstr "Добро пожаловать в %1$s%2$s"
+
+#: functions.php:221
+msgid "https://www.theclassictemplates.com/products/bakery-wordpress-theme"
+msgstr "https://www.theclassictemplates.com/products/bakery-wordpress-theme"
+
+#: functions.php:218
+msgid "https://live.theclassictemplates.com/demo/classic-bakery"
+msgstr "https://live.theclassictemplates.com/demo/classic-bakery"
+
+#: functions.php:215
+msgid "https://wordpress.org/support/theme/classic-bakery/reviews/"
+msgstr "https://wordpress.org/support/theme/classic-bakery/reviews/"
+
+#: functions.php:212
+msgid "https://wordpress.org/support/theme/classic-bakery"
+msgstr "https://wordpress.org/support/theme/classic-bakery"
+
+#: inc/customizer.php:90
+msgid "Enable Site Tagline"
+msgstr "Включить краткое описание сайта"
+
+#: inc/customizer.php:66
+msgid "Enable Site Title"
+msgstr "Включить название сайта"
+
+#: inc/customizer.php:274
+msgid "Check to Show preloader"
+msgstr "Отметьте, чтобы показать анимацию загрузки"
+
+#. translators: %s: post title
+#: search.php:14
+msgid "Search Results for: %s"
+msgstr "Результаты поиска для: %s"
+
+#: template-parts/post/content-audio.php:91
+#: template-parts/post/content-gallery.php:89
+#: template-parts/post/content-image.php:96
+#: template-parts/post/content-video.php:91 template-parts/post/content.php:96
+msgid "Continue reading <span class=\"meta-nav\">&rarr;</span>"
+msgstr "Продолжить чтение <span class=\"meta-nav\">&rarr;</span>"
+
+#: template-parts/post/content-audio.php:86
+#: template-parts/post/content-gallery.php:84
+#: template-parts/post/content-grid.php:79
+#: template-parts/post/content-image.php:91
+#: template-parts/post/content-video.php:86 template-parts/post/content.php:91
+msgid "Read More"
+msgstr "Читать далее"
+
+#: functions.php:95
+msgid "Appears on blog page sidebar"
+msgstr "Появляется на боковой панели страницы блога"
+
+#: functions.php:94
+msgid "Blog Sidebar"
+msgstr "Боковая панель блога"
+
+#: functions.php:43
+msgid "Primary Menu"
+msgstr "Основное меню"
+
+#: woocommerce/myaccount/form-login.php:86
+msgid "Email address"
+msgstr "Email-адрес"
+
+#: woocommerce/myaccount/form-login.php:79
+msgid "Username"
+msgstr "Имя пользователя"
+
+#: woocommerce/myaccount/form-login.php:70
+#: woocommerce/myaccount/form-login.php:107
+msgid "Register"
+msgstr "Регистрация"
+
+#: woocommerce/myaccount/form-login.php:57
+msgid "Lost your password?"
+msgstr "Забыли пароль?"
+
+#: woocommerce/myaccount/form-login.php:54
+msgid "Log in"
+msgstr "Войти"
+
+#: woocommerce/myaccount/form-login.php:51
+msgid "Remember me"
+msgstr "Запомнить меня"
+
+#: woocommerce/myaccount/form-login.php:43
+#: woocommerce/myaccount/form-login.php:93
+msgid "Password"
+msgstr "Пароль"
+
+#: woocommerce/myaccount/form-login.php:39
+msgid "Username or email address"
+msgstr "Имя пользователя или email-адрес"
+
+#: woocommerce/myaccount/form-login.php:32
+msgid "Login"
+msgstr "Вход"
+
+#: woocommerce/checkout/form-checkout.php:54
+msgid "Your order"
+msgstr "Ваш заказ"
+
+#: woocommerce/checkout/form-checkout.php:26
+msgid "You must be logged in to checkout."
+msgstr "Вы должны войти в систему, чтобы оформить заказ."
+
+#: content-page.php:24 template-parts/post/content-single.php:67
+msgid "Edit"
+msgstr "Изменить"
+
+#: content-page.php:20 template-full-width.php:26
+#: template-parts/post/content-audio.php:94
+#: template-parts/post/content-gallery.php:92
+#: template-parts/post/content-image.php:99
+#: template-parts/post/content-single.php:60
+#: template-parts/post/content-video.php:94 template-parts/post/content.php:99
+msgid "Pages:"
+msgstr "Страницы:"
+
+#: inc/select/category-dropdown-custom-control.php:27
+msgid "Select Category"
+msgstr "Выбрать рубрику"
+
+#: inc/tgm/tgm.php:9
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/tgm/class-tgm-plugin-activation.php:3520
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr "Установка плагина %1$s (%2$d/%3$d)"
+
+#: inc/tgm/class-tgm-plugin-activation.php:3518
+msgid "All installations have been completed."
+msgstr "Все установки завершены."
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:3517
+msgid "%1$s installed successfully."
+msgstr "%1$s был успешно установлен."
+
+#: inc/tgm/class-tgm-plugin-activation.php:3515
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr "Начался процесс установки, он может занять некоторое время, особенно на медленных серверах, будьте терпеливы."
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/tgm/class-tgm-plugin-activation.php:3512
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr "Установка и активация плагина %1$s (%2$d/%3$d)"
+
+#: inc/tgm/class-tgm-plugin-activation.php:3510
+msgid "All installations and activations have been completed."
+msgstr "Все процедуры установки и активации завершены."
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:3509
+#: inc/tgm/class-tgm-plugin-activation.php:3517
+msgid "Hide Details"
+msgstr "Скрыть детали"
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:3509
+#: inc/tgm/class-tgm-plugin-activation.php:3517
+msgid "Show Details"
+msgstr "Подробнее"
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:3509
+msgid "%1$s installed and activated successfully."
+msgstr "%1$s был успешно установлен и активирован."
+
+#: inc/tgm/class-tgm-plugin-activation.php:3507
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr "Началась установка и активация. Этот процесс может занять некоторое время, особенно на медленных серверах, будьте терпеливы."
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:3503
+msgid "The installation of %1$s failed."
+msgstr "Установка %1$s не удалась."
+
+#. translators: 1: plugin name, 2: error message.
+#: inc/tgm/class-tgm-plugin-activation.php:3501
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr "Возникла ошибка при установке %1$s: <strong>%2$s</strong>."
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: inc/tgm/class-tgm-plugin-activation.php:3498
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr "Обновление плагина %1$s (%2$d/%3$d)"
+
+#: inc/tgm/class-tgm-plugin-activation.php:3158
+msgid "Plugin activation failed."
+msgstr "Активация плагина не удалась."
+
+#: inc/tgm/class-tgm-plugin-activation.php:2934
+msgid "No plugins are available to be activated at this time."
+msgstr "Сейчас нет доступных плагинов для активации."
+
+#: inc/tgm/class-tgm-plugin-activation.php:2908
+msgid "No plugins were selected to be activated. No action taken."
+msgstr "Не выбрано плагинов для активации. Действий не требуется."
+
+#: inc/tgm/class-tgm-plugin-activation.php:2802
+msgid "No plugins are available to be updated at this time."
+msgstr "Сейчас нет доступных плагинов для обновления."
+
+#: inc/tgm/class-tgm-plugin-activation.php:2800
+msgid "No plugins are available to be installed at this time."
+msgstr "Сейчас нет доступных плагинов для установки."
+
+#: inc/tgm/class-tgm-plugin-activation.php:2759
+msgid "No plugins were selected to be updated. No action taken."
+msgstr "Не выбрано плагинов для обновления. Действий не требуется."
+
+#: inc/tgm/class-tgm-plugin-activation.php:2757
+msgid "No plugins were selected to be installed. No action taken."
+msgstr "Не выбрано плагинов для установки. Действий не требуется."
+
+#: inc/tgm/class-tgm-plugin-activation.php:2726
+msgid "Activate"
+msgstr "Активировать"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2723
+msgid "Update"
+msgstr "Обновление"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2717
+msgid "Install"
+msgstr "Установка"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2684
+msgid "Upgrade message from the plugin author:"
+msgstr "Сообщение об обновлении от автора плагина:"
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/tgm/class-tgm-plugin-activation.php:2614
+msgid "Activate %2$s"
+msgstr "Активировать %2$s"
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/tgm/class-tgm-plugin-activation.php:2608
+msgid "Update %2$s"
+msgstr "Обновить %2$s"
+
+#. translators: %2$s: plugin name in screen reader markup
+#: inc/tgm/class-tgm-plugin-activation.php:2603
+msgid "Install %2$s"
+msgstr "Установить %2$s"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2554
+msgid "Status"
+msgstr "Статус"
+
+#: inc/addon.php:41 inc/tgm/class-tgm-plugin-activation.php:2553
+msgid "Version"
+msgstr "Версия"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2549
+msgid "Type"
+msgstr "Тип"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2548
+msgid "Source"
+msgstr "Источник"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2547
+msgid "Plugin"
+msgstr "Плагин"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2533
+msgid "No plugins to install, update or activate."
+msgstr "Нет плагинов для установки, обновления или активации."
+
+#: inc/tgm/class-tgm-plugin-activation.php:2510
+msgid "Available version:"
+msgstr "Доступная версия:"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2498
+msgid "Minimum required version:"
+msgstr "Миним. необходимая версия:"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2490
+msgid "Installed version:"
+msgstr "Установленная версия:"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2482
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr "неизвестный"
+
+#. translators: 1: number of plugins.
+#: inc/tgm/class-tgm-plugin-activation.php:2400
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] "Чтобы активировать <span class=\"count\">(%s)</span>"
+msgstr[1] "Чтобы активировать <span class=\"count\">(%s)</span>"
+msgstr[2] "Чтобы активировать <span class=\"count\">(%s)</span>"
+
+#. translators: 1: number of plugins.
+#: inc/tgm/class-tgm-plugin-activation.php:2396
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] "Доступно обновление <span class=\"count\">(%s)</span>"
+msgstr[1] "Доступно обновление <span class=\"count\">(%s)</span>"
+msgstr[2] "Доступно обновлений <span class=\"count\">(%s)</span>"
+
+#. translators: 1: number of plugins.
+#: inc/tgm/class-tgm-plugin-activation.php:2392
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] "Чтобы установить <span class=\"count\">(%s)</span>"
+msgstr[1] "Чтобы установить <span class=\"count\">(%s)</span>"
+msgstr[2] "Чтобы установить <span class=\"count\">(%s)</span>"
+
+#. translators: 1: number of plugins.
+#: inc/tgm/class-tgm-plugin-activation.php:2388
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] "Все <span class=\"count\">(%s)</span>"
+msgstr[1] "Все <span class=\"count\">(%s)</span>"
+msgstr[2] "Все <span class=\"count\">(%s)</span>"
+
+#. translators: 1: install status, 2: update status
+#: inc/tgm/class-tgm-plugin-activation.php:2342
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2333
+msgid "Update recommended"
+msgstr "Рекомендуется обновление"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2330
+msgid "Requires Update"
+msgstr "Требуется обновление"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2327
+msgid "Required Update not Available"
+msgstr "Требуемое обновление недоступно"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2321
+msgid "Active"
+msgstr "Активно"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2319
+msgid "Installed But Not Activated"
+msgstr "Установлен, но не активирован"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2315
+msgid "Not Installed"
+msgstr "Не установлен"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2298
+msgid "Pre-Packaged"
+msgstr "Предварительно упакованный"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2295
+msgid "External Source"
+msgstr "Внешний источник"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2292
+msgid "WordPress Repository"
+msgstr "Репозиторий WordPress"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2276
+msgid "Recommended"
+msgstr "Рекомендуется"
+
+#: inc/tgm/class-tgm-plugin-activation.php:2273
+#: woocommerce/myaccount/form-login.php:39
+#: woocommerce/myaccount/form-login.php:43
+#: woocommerce/myaccount/form-login.php:79
+#: woocommerce/myaccount/form-login.php:86
+#: woocommerce/myaccount/form-login.php:93
+msgid "Required"
+msgstr "Необходим"
+
+#. translators: %s: version number
+#: inc/tgm/class-tgm-plugin-activation.php:1982
+msgid "TGMPA v%s"
+msgstr "TGMPA v%s"
+
+#: inc/tgm/class-tgm-plugin-activation.php:1121
+#: inc/tgm/class-tgm-plugin-activation.php:2948
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr "и"
+
+#: inc/tgm/class-tgm-plugin-activation.php:937
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
+msgstr "Пакет удаленного плагина состоит из нескольких файлов, но файлы не упакованы в папку."
+
+#: inc/tgm/class-tgm-plugin-activation.php:934
+#: inc/tgm/class-tgm-plugin-activation.php:937
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
+msgstr "Свяжитесь с поставщиком плагина и попросите его упаковать плагин в соответствии с рекомендациями WordPress."
+
+#: inc/tgm/class-tgm-plugin-activation.php:934
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
+msgstr "В пакете удаленного плагина нет папки с нужным ярлыком и переименование не помогло."
+
+#: inc/tgm/class-tgm-plugin-activation.php:523
+msgid "Update Required"
+msgstr "Требуется обновление"
+
+#: inc/tgm/class-tgm-plugin-activation.php:522
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr "Этот плагин необходимо обновить, чтобы он был совместим с вашей темой."
+
+#: inc/tgm/class-tgm-plugin-activation.php:397
+msgid "Please contact the administrator of this site for help."
+msgstr "Обратитесь за помощью к администратору этого сайта."
+
+#: inc/tgm/class-tgm-plugin-activation.php:396
+msgid "There are one or more required or recommended plugins to install, update or activate."
+msgstr "Имеются один или более требуемых, или рекомендуемых плагинов для установки, обновления или активации."
+
+#: inc/tgm/class-tgm-plugin-activation.php:395
+msgid "Dismiss this notice"
+msgstr "Отклонить это уведомление"
+
+#. translators: 1: dashboard link.
+#: inc/tgm/class-tgm-plugin-activation.php:394
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr "Все плагины были успешно установлены и активированы. %1$s"
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:392
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
+msgstr "Плагин не активирован. Тема требует более новую версию %s. Обновите плагин."
+
+#. translators: 1: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:390
+msgid "No action taken. Plugin %1$s was already active."
+msgstr "Действие не требовалось. Плагин %1$s уже активен."
+
+#: inc/tgm/class-tgm-plugin-activation.php:388
+#: inc/tgm/class-tgm-plugin-activation.php:2952
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] "Следующий плагин был успешно активирован:"
+msgstr[1] "Следующие плагины были успешно активированы:"
+msgstr[2] "Следующие плагинов был успешно активирован:"
+
+#: inc/tgm/class-tgm-plugin-activation.php:387
+#: inc/tgm/class-tgm-plugin-activation.php:3159
+msgid "Plugin activated successfully."
+msgstr "Плагин успешно активирован."
+
+#: inc/tgm/class-tgm-plugin-activation.php:386
+#: inc/tgm/class-tgm-plugin-activation.php:827
+#: inc/tgm/class-tgm-plugin-activation.php:2533
+#: inc/tgm/class-tgm-plugin-activation.php:3580
+msgid "Return to the Dashboard"
+msgstr "Вернуться в консоль"
+
+#: inc/tgm/class-tgm-plugin-activation.php:385
+msgid "Return to Required Plugins Installer"
+msgstr "Вернуться к установке требуемых плагинов"
+
+#: inc/tgm/class-tgm-plugin-activation.php:380
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] "Начать активацию плагина"
+msgstr[1] "Начать активацию плагинов"
+msgstr[2] "Начать активацию плагинов"
+
+#: inc/tgm/class-tgm-plugin-activation.php:375
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] "Начать обновление плагина"
+msgstr[1] "Начать обновление плагинов"
+msgstr[2] "Начать обновление плагинов"
+
+#: inc/tgm/class-tgm-plugin-activation.php:370
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] "Начать установку плагина"
+msgstr[1] "Начать установку плагинов"
+msgstr[2] "Начать установку плагинов"
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:364
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] "Следующий рекомендуемый плагин в настоящее время неактивен: %1$s."
+msgstr[1] "Следующие рекомендуемые плагины в настоящее время неактивны: %1$s."
+msgstr[2] "Следующие рекомендуемые плагины в настоящее время неактивны: %1$s."
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:358
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] "Следующий необходимый плагин в настоящее время неактивен: %1$s."
+msgstr[1] "Следующие необходимые плагины в настоящее время неактивны: %1$s."
+msgstr[2] "Следующие необходимые плагины в настоящее время неактивны: %1$s."
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:352
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] "Доступно обновление плагина: %1$s."
+msgstr[1] "Доступны обновления плагинов: %1$s."
+msgstr[2] "Доступны обновления плагинов: %1$s."
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:346
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] "Этот плагин должен быть обновлен до последней версии, чтобы обеспечить максимальную совместимость с этой темой: %1$s."
+msgstr[1] "Эти плагины должны быть обновлены до последней версии, чтобы обеспечить максимальную совместимость с этой темой: %1$s."
+msgstr[2] "Эти плагины должны быть обновлены до последней версии, чтобы обеспечить максимальную совместимость с этой темой: %1$s."
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:340
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] "Тема рекомендует следующий плагин: %1$s."
+msgstr[1] "Тема рекомендует следующие плагины: %1$s."
+msgstr[2] "Тема рекомендует следующие плагины: %1$s."
+
+#. translators: 1: plugin name(s).
+#: inc/tgm/class-tgm-plugin-activation.php:334
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] "Эта тема требует следующий плагин: %1$s."
+msgstr[1] "Тема предусматривает следующий плагин: %1$s."
+msgstr[2] "Эта тема требует следующих плагинов: %1$s."
+
+#: inc/tgm/class-tgm-plugin-activation.php:333
+msgid "Something went wrong with the plugin API."
+msgstr "Что-то пошло не так с API плагина."
+
+#. translators: %s: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:332
+msgid "Updating Plugin: %s"
+msgstr "Обновление плагина: %s"
+
+#. translators: %s: plugin name.
+#: inc/tgm/class-tgm-plugin-activation.php:330
+msgid "Installing Plugin: %s"
+msgstr "Установка плагина: %s"
+
+#: inc/tgm/class-tgm-plugin-activation.php:328
+msgid "Install Plugins"
+msgstr "Установить плагины"
+
+#: inc/tgm/class-tgm-plugin-activation.php:327
+msgid "Install Required Plugins"
+msgstr "Установить требуемые плагины"
+
+#: inc/customizer.php:1469
+msgid "Select your desired font for the body."
+msgstr "Выберите желаемый шрифт для основной части."
+
+#: inc/customizer.php:1459
+msgid "Select your desired font for the headings."
+msgstr "Выбрать желаемый шрифт для заголовков."
+
+#: inc/customizer.php:1386
+msgid "Google Fonts"
+msgstr "Шрифты Google"
+
+#: inc/customizer.php:1265
+msgid "Copyright Line"
+msgstr "Строка авторского права"
+
+#: inc/customizer.php:1218
+msgid "Manage Footer Section"
+msgstr "Управление разделом подвала"
+
+#: inc/customizer.php:664 inc/customizer.php:863
+msgid "Check To Enable This Section"
+msgstr "Отметьте, чтобы включить этот раздел"
+
+#: inc/customizer.php:686
+msgid "Add Button Text"
+msgstr "Добавить текст кнопки"
+
+#: inc/customizer.php:674
+msgid "Select the post category to show slider"
+msgstr "Выбрать рубрику записи для показа слайдера"
+
+#: inc/customizer.php:634
+msgid "Instagram Link"
+msgstr "Ссылка на Instagram"
+
+#: inc/customizer.php:622
+msgid "Twitter Link"
+msgstr "Ссылка на Twitter"
+
+#: inc/customizer.php:610
+msgid "Facebook Link"
+msgstr "Ссылка на Facebook"
+
+#: inc/customizer.php:359
+msgid "Button Link"
+msgstr "Ссылка кнопки"
+
+#: inc/customizer.php:347
+msgid "Button Text"
+msgstr "Текст кнопки"
+
+#: inc/customizer.php:333
+msgid "Manage Header Section"
+msgstr "Управление разделом заголовка"
+
+#: inc/customizer.php:257
+msgid "Theme Options Panel"
+msgstr "Панель настроек темы"
+
+#: searchform.php:13
+msgctxt "submit button"
+msgid "Search"
+msgstr "Поиск"
+
+#: footer.php:36
+msgid "Bakery WordPress Theme"
+msgstr "Тема Bakery WordPress"
+
+#: header.php:82
+msgid "CLOSE"
+msgstr "ЗАКРЫТЬ"
+
+#: header.php:72
+msgid "Top Menu"
+msgstr "Верхнее меню"
+
+#: header.php:68
+msgid "MENU"
+msgstr "МЕНЮ"
+
+#: header.php:32
+msgid "Skip to content"
+msgstr "Перейти к содержимому"
+
+#: 404.php:20 inc/customizer.php:1200
+msgid "Looks like you have taken a wrong turn.....Don't worry... it happens to the best of us."
+msgstr "Кажется, вы ошиблись… Не волнуйтесь… это случается с лучшими из нас."
+
+#: 404.php:15 inc/customizer.php:1183
+msgid "404 Not Found"
+msgstr "Не найдено 404"
+
+#: no-results.php:26
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr "Кажется, мы не можем найти то, что вы ищите. Возможно, поможет поиск."
+
+#: no-results.php:21
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "По вашему запросу ничего не найдено. Попробуйте другие ключевые слова."
+
+#. translators: %s: post title
+#: no-results.php:17
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "Готовы опубликовать свою первую запись? <a href=\"%1$s\">Начните здесь</a>."
+
+#: no-results.php:12
+msgid "Nothing Found"
+msgstr "Ничего не найдено"
+
+#: comments.php:67
+msgid "Comments are closed."
+msgstr "Обсуждение закрыто."
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://www.theclassictemplates.com/"
+msgstr "https://www.theclassictemplates.com/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "classictemplate"
+msgstr "classictemplate"
+
+#. Theme URI of the theme
+#: style.css functions.php:203
+#, gp-priority: low
+msgid "https://www.theclassictemplates.com/products/free-bakery-wordpress-theme"
+msgstr "https://www.theclassictemplates.com/products/free-bakery-wordpress-theme"
